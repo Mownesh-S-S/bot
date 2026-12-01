@@ -33,6 +33,7 @@ dependencies {
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 	testAnnotationProcessor 'org.projectlombok:lombok'
 	implementation 'org.springframework.ai:spring-ai-starter-model-ollama'
+	implementation 'org.springframework.ai:spring-ai-starter-model-chat-memory'
 	//implementation 'org.springframework.ai:spring-ai-vector-store-advisor' // renamed from spring-ai-advisors-vector-store in 2.x
 	//implementation 'org.springframework.ai:spring-ai-rag'
 }

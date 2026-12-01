@@ -6,4 +6,6 @@ public interface ChatService {
 
     Flux<String> chatStream(String prompt);
 
+    Flux<String> chatStream(String prompt , String conversationId);
+
 }
